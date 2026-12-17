@@ -19,4 +19,4 @@ Students and staff often don't know which rooms or equipment (projectors, laptop
 ## Benefits
 - No more double bookings
 - Saves time for students and staff
-- Better use of shared university resources and easier tracking of how rooms and equipment are used
+- Better use of shared university resources
