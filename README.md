@@ -14,8 +14,9 @@ Students and staff often don't know which rooms or equipment (projectors, laptop
 - Students
 - Teaching staff
 - Department administrators
+- IT and facilities staff who manage equipment
 
 ## Benefits
 - No more double bookings
 - Saves time for students and staff
-- Easy tracking of how rooms and equipment are used
+- Better use of shared university resources
